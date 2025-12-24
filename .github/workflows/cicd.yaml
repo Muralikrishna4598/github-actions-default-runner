@@ -1,0 +1,9 @@
+name: first gha test
+on:
+ push
+jobs:
+ my-first-job:
+  runs-on: ubuntu-latest
+  steps:
+   - name: message
+     run: echo "hello murali! welcome to Github Actions"
